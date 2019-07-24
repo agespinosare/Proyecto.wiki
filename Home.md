@@ -1,0 +1,1 @@
+Aquí abria una wiki, pero como no se meter imagenes no hay wiki :'c
